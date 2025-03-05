@@ -22,6 +22,9 @@
 [백준 코딩테스트 초보 추천 문제](https://codingdodo.tistory.com/94)
 
 - 1일차: 깡구현
+  - 브론즈 - [21918](https://www.acmicpc.net/problem/21918)
+  - 실버 - [1138](https://www.acmicpc.net/problem/1138)
+  - 골드 - [22860](https://www.acmicpc.net/problem/22860)
 - 2일차: BFS
 - 3일차: DFS
 - 4일차: two-pointer
