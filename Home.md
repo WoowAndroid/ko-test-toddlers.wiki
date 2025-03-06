@@ -29,6 +29,9 @@
   - 실버 - [1138번](https://www.acmicpc.net/problem/1138)
   - 골드 - [22860번](https://www.acmicpc.net/problem/22860)
 - 3.7(금) 2일차 : BFS
+  - 실버2 - [2644번](https://www.acmicpc.net/problem/2644)
+  - 실버1 - [2178번](https://www.acmicpc.net/problem/2178)
+  - 실버1 - [1743번](https://www.acmicpc.net/problem/1743)
 - 3.8(토) 3일차 : DFS
 - 3.9(일) 4일차 : two-pointer
 - 3.10(월) 5일차 : 이분탐색
