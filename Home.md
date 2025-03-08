@@ -35,7 +35,7 @@
 - 3.8(토) 3일차 : DFS
   - 실버2 - [2677번 dom](https://www.acmicpc.net/problem/10552)
   - 실버1 - [11403번 경로찾기](https://www.acmicpc.net/problem/11403)
-  - 실버1 - [10026번 적록색약](https://www.acmicpc.net/problem/10026)
+  - 골드5 - [10026번 적록색약](https://www.acmicpc.net/problem/10026)
 - 3.9(일) 4일차 : two-pointer
 - 3.10(월) 5일차 : 이분탐색
 - 3.11(화) 6일차 : DP
