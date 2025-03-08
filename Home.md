@@ -38,8 +38,8 @@
   - 골드5 - [10026번 적록색약](https://www.acmicpc.net/problem/10026)
 - 3.9(일) 4일차 : two-pointer
   - 새싹 탈출을 위한 문제
-    - 실버5 - [11728 배열합치기](https://www.acmicpc.net/problem/11728)
-    - 실버3 - [21921 블로그](https://www.acmicpc.net/problem/21921)
+    - 실버5 - [11728번 배열합치기](https://www.acmicpc.net/problem/11728)
+    - 실버3 - [21921번 블로그](https://www.acmicpc.net/problem/21921)
     - 실버1 - [2531번 회전 초밥](https://www.acmicpc.net/problem/2531)
   - 도전 문제!
     - 골드5 - [22862번 가장 긴 짝수 연속한 부분 수열](https://www.acmicpc.net/problem/22862)
