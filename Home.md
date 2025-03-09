@@ -44,4 +44,11 @@
   - 도전 문제!
     - 골드5 - [22862번 가장 긴 짝수 연속한 부분 수열](https://www.acmicpc.net/problem/22862)
 - 3.10(월) 5일차 : 이분탐색
+    - 기본 문제
+    - 실버4 - [1920번 수 찾기](https://www.acmicpc.net/problem/1920)
+    - 실버5 - [10815번 숫자 카드](https://www.acmicpc.net/problem/10815)
+    - 도전 문제!
+    - 실버2 - [2805번 나무 자르기](https://www.acmicpc.net/problem/2805)
+    - 실버2 - [2512번 예산](https://www.acmicpc.net/problem/2512)
+
 - 3.11(화) 6일차 : DP
