@@ -24,6 +24,8 @@
 아래 블로그 참고하여 유형별 문제 뽑기  
 [백준 코딩테스트 초보 추천 문제 모음(브론즈~골드3)](https://codingdodo.tistory.com/94)
 
+### 백준
+
 - 3.6(목) 1일차 : 깡구현
   - 브론즈 - [21918번](https://www.acmicpc.net/problem/21918)
   - 실버 - [1138번](https://www.acmicpc.net/problem/1138)
@@ -57,3 +59,12 @@
     - 실버3 - [2579번 계단 오르기](https://www.acmicpc.net/problem/2579)
   - 도전 문제!
     - 골드5 - [2240번 자두나무](https://www.acmicpc.net/problem/2240)
+
+
+### 프로그래머스
+
+- 3.11(화) 7일차 : 랜덤
+  - 기본 문제 
+    - 2단계 - [최댓값과 최솟값](https://school.programmers.co.kr/learn/courses/30/lessons/12939)
+    - 2단계 - [튜플](https://school.programmers.co.kr/learn/courses/30/lessons/64065)
+
