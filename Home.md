@@ -63,7 +63,7 @@
 
 ### 프로그래머스
 
-- 3.11(화) 7일차 : 랜덤
+- 3.12(수) 7일차 : 랜덤
   - 기본 문제 
     - 2단계 - [최댓값과 최솟값](https://school.programmers.co.kr/learn/courses/30/lessons/12939)
     - 2단계 - [튜플](https://school.programmers.co.kr/learn/courses/30/lessons/64065)
